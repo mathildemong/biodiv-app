@@ -16,7 +16,7 @@ export function SpeciesItem({ species }) {
     <li style={{
       display: 'flex',
       alignItems: 'center',
-      gap: '1rem',
+      gap: 'clamp(0.5rem, 3vw, 1rem)',
       marginBottom: '1rem',
       paddingBottom: '1rem',
       borderBottom: '1px solid rgba(255,255,255,0.2)',
@@ -28,11 +28,11 @@ export function SpeciesItem({ species }) {
           <img
             src={image}
             alt={species.species || species.scientificName}
-            style={{ width: 64, height: 64, objectFit: 'cover', borderRadius: '8px' }}
+            style={{ width: 'clamp(48px, 12vw, 64px)', height: 'clamp(48px, 12vw, 64px)', objectFit: 'cover', borderRadius: '8px' }}
           />
         ) : (
           <div style={{
-            width: 64, height: 64, borderRadius: '8px',
+            width: 'clamp(48px, 12vw, 64px)', height: 'clamp(48px, 12vw, 64px)', borderRadius: '8px',
             background: 'rgba(255,255,255,0.2)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: '1.5rem',
@@ -40,16 +40,16 @@ export function SpeciesItem({ species }) {
         )}
       </a>
 
-      <div>
+      <div style={{ minWidth: 0, flex: 1 }}>
         
           <a href={wikiUrl}
           target="_blank"
           rel="noreferrer"
-          style={{ color: 'white', textDecoration: 'underline', fontWeight: 'bold', display: 'block', marginBottom: '0.25rem' }}
+          style={{ color: 'white', textDecoration: 'underline', fontWeight: 'bold', display: 'block', marginBottom: '0.25rem', fontSize: 'clamp(0.9rem, 3vw, 1rem)', wordBreak: 'break-word' }}
         >
           {species.species || species.scientificName}
         </a>
-        <span style={{ fontSize: '0.85rem', opacity: 0.8 }}>
+        <span style={{ fontSize: 'clamp(0.75rem, 2.5vw, 0.85rem)', opacity: 0.8, display: 'block', wordBreak: 'break-word' }}>
           {species.kingdom} {species.family ? `· ${species.family}` : ''}
         </span>
       </div>

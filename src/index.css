@@ -28,6 +28,16 @@
   @media (max-width: 1024px) {
     font-size: 16px;
   }
+
+  @media (max-width: 768px) {
+    font-size: 15px;
+    letter-spacing: 0.15px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 14px;
+    letter-spacing: 0.14px;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -64,6 +74,10 @@ body {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
+
+  @media (max-width: 768px) {
+    border-inline: none;
+  }
 }
 
 h1,
@@ -81,6 +95,15 @@ h1 {
     font-size: 36px;
     margin: 20px 0;
   }
+  @media (max-width: 768px) {
+    font-size: 28px;
+    margin: 16px 0;
+  }
+  @media (max-width: 480px) {
+    font-size: 22px;
+    margin: 12px 0;
+    letter-spacing: -0.66px;
+  }
 }
 h2 {
   font-size: 24px;
@@ -89,6 +112,13 @@ h2 {
   margin: 0 0 8px;
   @media (max-width: 1024px) {
     font-size: 20px;
+  }
+  @media (max-width: 768px) {
+    font-size: 18px;
+  }
+  @media (max-width: 480px) {
+    font-size: 16px;
+    letter-spacing: -0.16px;
   }
 }
 p {
